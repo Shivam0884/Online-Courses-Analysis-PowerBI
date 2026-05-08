@@ -2,33 +2,43 @@
 
 ## 📌 Project Overview
 
-This project focuses on analyzing online courses data collected from multiple EdTech platforms.  
-The objective is to uncover insights related to course categories, learner engagement, languages, subtitles, instructor performance, and trending skills using Power BI.
+This project focuses on analyzing online courses data collected from multiple EdTech platforms using Power BI.  
+The main objective of this analysis is to uncover meaningful insights related to course categories, viewer engagement, language preferences, subtitles, trending skills, and instructor performance.
 
-The dashboard helps EdTech companies make data-driven decisions for expanding their recorded lecture offerings.
+The dashboard helps EdTech companies make data-driven decisions to improve their recorded lecture offerings and understand learner preferences effectively.
 
 ---
 
-# 🎯 Business Problem
+# 🎯 Problem Statement
 
-An EdTech startup wants to grow its recorded lecture services by understanding:
+The company wants to analyze recorded lecture data collected from various EdTech websites to identify trends, opportunities, and areas of improvement.
 
-- Which categories are most popular
-- Viewer engagement patterns
-- Trending skills in the market
-- Language preferences
+The analysis mainly focuses on:
+
+- Course type distribution across categories
+- Average viewer engagement
+- Trending skills in the educational landscape
+- Language distribution and preferences
 - Impact of subtitles on views
-- Top instructors by category
+- Top instructors based on ratings
 
-The analysis is mainly focused on **category-wise insights**.
+## 🖼️ Problem Statement Preview
+
+![Problem Statement](https://raw.githubusercontent.com/Shivam0884/Online-Courses-Analysis-PowerBI/main/Screenshot%202026-05-08%20173127.png)
 
 ---
 
-# 📈 Dashboard Insights
+# 📈 Dashboard Preview
 
-## 1. Course Type Distribution
-- Analyzed distribution of course types across categories
-- Counted courses by category and sub-category
+![Dashboard](https://raw.githubusercontent.com/Shivam0884/Online-Courses-Analysis-PowerBI/main/Screenshot%202026-05-08%20172622.png)
+
+---
+
+# 📊 Key Insights from Dashboard
+
+## 1. Course Type Popularity
+- Analyzed the distribution of course types across categories.
+- Identified the most popular course formats among learners.
 
 ## 2. Average Views Analysis
 - Calculated average views by:
@@ -37,22 +47,18 @@ The analysis is mainly focused on **category-wise insights**.
   - Language
 
 ## 3. Trending Skills
-- Identified the most demanding skills in online education
-- Created a skill word cloud visualization
+- Identified the most demanding skills in the online education market.
+- Visualized trending skills using a word cloud.
 
 ## 4. Language Distribution
-- Analyzed languages used in course creation
-- Identified the most prominent language
+- Analyzed courses created in different languages.
+- Identified the most prominent language among all courses.
 
-## 5. Language Preference by Category
-- Compared viewer preferences across top categories
+## 5. Subtitle Impact Analysis
+- Investigated the relationship between subtitle availability and viewer engagement.
 
-## 6. Subtitle vs Viewer Engagement
-- Investigated relationship between subtitles and course views
-
-## 7. Top Instructors Analysis
-- Identified top instructors based on ratings
-- Category-wise and sub-category-wise analysis
+## 6. Instructor Performance
+- Identified top instructors based on ratings across categories and sub-categories.
 
 ---
 
@@ -62,62 +68,47 @@ The analysis is mainly focused on **category-wise insights**.
 - Power Query
 - DAX
 - Excel / CSV Dataset
-- Data Cleaning & Visualization
+- Data Cleaning
+- Data Visualization
 
 ---
 
-# 📊 Dashboard Preview
+# 📂 Project Files
 
-## Problem Statement
-
-![Problem Statement](Images/problem_statement.png)
-
-## Dashboard
-
-![Dashboard](Images/dashboard.png)
+- `powerbi project.pbit` → Power BI Dashboard File
+- `Online_Courses.csv.zip` → Dataset
+- Dashboard Screenshots
+- README Documentation
 
 ---
 
-# 📌 Key Features
+# ✨ Dashboard Features
 
-- Interactive Filters
-- Category-wise Analysis
-- Skill Word Cloud
+- Interactive Category Filters
+- Sub-category Analysis
 - Language Insights
+- Viewer Engagement Metrics
+- Skill Trend Visualization
 - Instructor Ranking
-- Subtitle Impact Analysis
-
----
-
-# 📂 Project Structure
-
-```text
-Online-Courses-Analysis/
-│
-├── Dashboard/
-├── Dataset/
-├── Images/
-└── README.md
-```
+- Subtitle Analysis
 
 ---
 
 # 🚀 Future Improvements
 
-- Add predictive analytics
-- Add recommendation system
+- Add real-time data integration
 - Deploy dashboard online
-- Real-time data integration
+- Add predictive analytics
+- Build recommendation system
 
 ---
 
 # 👨‍💻 Author
 
-Shivam Kumar
+## Shivam Kumar
 
-- LinkedIn: add-your-link
-- GitHub: add-your-link
+- GitHub: https://github.com/Shivam0884
 
 ---
 
-# ⭐ If you found this project useful, give it a star!
+# ⭐ If you found this project useful, consider giving it a star!
